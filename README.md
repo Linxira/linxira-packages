@@ -1,10 +1,10 @@
 # Linxira Packages
 
-Signed `[linxira]` package repository for Linxira OS, served by GitHub Pages.
+Signed `[linxira]` package repository for Linxira, served by GitHub Pages.
 It hosts the first-party packages (Shelly, Calamares, the software catalog,
 the transaction backend, and the desktop tools) together with detached
 signatures, a signed pacman database, and a `SHA256SUMS` manifest, so Linxira
-OS installations and ISO builds consume released artifacts reproducibly.
+installations and ISO builds consume released artifacts reproducibly.
 
 - Repository URLs:
   - `https://linxira.github.io/linxira-packages/x86_64`
@@ -74,9 +74,9 @@ Usage: `fetch-linxira-packages.sh [--repo URL] [--arch x86_64] [--output DIR] [P
 
 ## 简体中文
 
-面向 Linxira OS 的签名 `[linxira]` 软件包仓库，由 GitHub Pages 托管。仓库保存
+面向 Linxira 的签名 `[linxira]` 软件包仓库，由 GitHub Pages 托管。仓库保存
 自研软件包（Shelly、Calamares、软件目录、事务后端与桌面工具），附带分离签名、
-签名的 pacman 数据库与 `SHA256SUMS` 清单，使 Linxira OS 安装与 ISO 构建可以从
+签名的 pacman 数据库与 `SHA256SUMS` 清单，使 Linxira 安装与 ISO 构建可以从
 已发布产物可复现地获取。
 
 - 仓库地址：
